@@ -1,0 +1,63 @@
+<script>
+
+/*17. Fa ̧ca um programa em JavaScript que preencha um vetor com seis
+elementos num ́ericos inteiros. Calcule e mostre:
+a) todos os n ́umeros pares;
+b) a quantidade de n ́umeros pares;
+c) todos os n ́umeros  ́ımpares;
+d) a quantidade de n ́umeros  ́ımpares.*/
+
+
+let numeros = [];
+
+for (let i = 0; i < 6; i++) {
+  
+ let valor = prompt("Digite um número inteiro:");
+  
+ numeros.push(Number(valor));
+}
+
+let pares = [];
+let impares = [];
+
+for (let i = 0; i < numeros.length; i++) {
+  
+    if (numeros[i] % 2 === 0) {
+    pares.push(numeros[i]);
+  } 
+  
+  else {
+    impares.push(numeros[i]);
+  }
+
+}
+
+console.log("Números pares:", pares);
+
+console.log("Quantidade de pares:", pares.length);
+
+console.log("Números ímpares:", impares);
+
+
+console.log("Quantidade de ímpares:", impares.length);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>

@@ -1,0 +1,38 @@
+<script>
+
+/*9. Escreva um programa em JavaScript que declare um vetor de inteiros
+com tamanho 6 e preencha-o com valores fornecidos pelo usu ario. Em
+seguida, encontre e exiba a soma dos elementos que est ̃ao nas posi ̧c ̃oes
+pares do vetor ( ́ındices pares).*/
+
+let numeros = [];
+
+for (let i = 0; i < 6; i++) {
+  let valor = parseInt(prompt("Digite um número inteiro para a posição " + i + ":"));
+  numeros.push(valor);
+}
+
+let soma = 0;
+for (let i = 0; i < numeros.length; i += 2) {
+  soma += numeros[i];
+}
+
+
+console.log("A soma dos elementos nas posições pares é: " + soma);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>

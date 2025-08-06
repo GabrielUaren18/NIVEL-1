@@ -1,0 +1,33 @@
+<script>
+
+/*16. Escreva um programa em JavaScript que declare um vetor de inteiros
+com tamanho 5 e preencha-o com valores fornecidos pelo usu ́ario. Em
+seguida, exiba os elementos do vetor em ordem crescente.*/
+
+let numeros = [];
+
+for (let i = 0; i < 5; i++) {
+  
+    let valor = prompt("Digite um número:");
+  
+    numeros.push(Number(valor));
+
+}
+
+numeros.sort((a, b) => a - b);
+
+console.log("Números em ordem crescente:");
+
+console.log(numeros);
+
+
+
+
+
+
+
+
+
+
+
+</script>

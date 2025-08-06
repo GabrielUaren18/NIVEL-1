@@ -1,0 +1,45 @@
+<script>
+
+/*Escreva um programa em JavaScript que declare um vetor de inteiros
+com tamanho 5 e preencha-o com valores fornecidos pelo usu ́ario. Em
+seguida, encontre e exiba o maior elemento do vetor.*/
+
+
+
+let numeros = [];
+
+for (let i = 0; i < 5; i++) {
+  numeros[i] = Number(prompt("Digite um número:"));
+}
+
+let maior = numeros[0];
+
+for (let i = 1; i < 5; i++) {
+  if (numeros[i] > maior) {
+    maior = numeros[i];
+  }
+}
+
+console.log("O maior número é: " + maior);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>

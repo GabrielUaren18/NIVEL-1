@@ -1,0 +1,67 @@
+<script>
+
+/*18. Fa ̧ca um programa em JavaScript que preencha um vetor com sete
+n ́umeros inteiros, calcule e mostre:
+a) os numeros multiplos de 2;
+b) os numeros multiplos de 3;
+c) os numeros multiplos de 2 e de 3.*/
+
+let numeros = [];
+
+for (let i = 0; i < 7; i++) {
+    
+    let valor = prompt("Digite um número inteiro:");
+    
+    numeros.push(Number(valor));
+}
+
+let mult2 = [];
+
+let mult3 = [];
+
+let mult2e3 = [];
+
+for (let i = 0; i < numeros.length; i++) {
+    
+    if (numeros[i] % 2 === 0) {
+        mult2.push(numeros[i]);
+    }
+    
+    if (numeros[i] % 3 === 0) {
+        mult3.push(numeros[i]);
+    }
+    
+    if (numeros[i] % 2 === 0 && numeros[i] % 3 === 0) {
+        mult2e3.push(numeros[i]);
+    
+    }
+
+}
+
+console.log("Múltiplos de 2:", mult2);
+
+console.log("Múltiplos de 3:", mult3);
+
+console.log("Múltiplos de 2 e 3:", mult2e3);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>

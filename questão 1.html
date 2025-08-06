@@ -1,0 +1,25 @@
+<script> 
+
+
+
+/*1. Escreva um programa em JavaScript que declare um vetor de n ́umeros
+reais com tamanho 4 e preencha-o com valores fornecidos pelo usu ́ario.
+Em seguida, exiba a m edia dos elementos do vetor.*/
+
+
+
+let vetor = new Array(4);
+
+for (let index = 0; index < vetor.length; index++) {
+  vetor[index] = Number(prompt("Digite um Número Inteiro")) + (index + 1);
+}
+
+for (let index = 0; index < vetor.length; index++) {
+  console.log(`Vetor posição ${index} = ${vetor[index]}`);
+}
+
+
+
+
+
+</script>

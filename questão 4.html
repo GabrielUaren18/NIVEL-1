@@ -1,0 +1,24 @@
+<script>
+
+/*Escreva um programa em JavaScript que declare um vetor de inteiros
+com tamanho 5 e preencha-o com valores fornecidos pelo usu ́ario. Em
+seguida, encontre e exiba o menor elemento do vetor.*/
+
+
+  let numeros = [];
+  let menor;
+
+  for (let i = 0; i < 5; i++) {
+    let valor = Number(prompt("Digite um número:"));
+    numeros.push(valor);
+
+    if (i === 0 || valor < menor) {
+      menor = valor;
+    }
+  }
+
+  alert("O menor número digitado foi: " + menor);
+
+
+
+</script>

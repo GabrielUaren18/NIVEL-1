@@ -1,0 +1,41 @@
+<script>
+
+/*14. Escreva um programa em JavaScript que declare um vetor de inteiros
+com tamanho 7 e preencha-o com valores fornecidos pelo usu ́ario. Em
+seguida, encontre e exiba a soma dos elementos que est ̃ao nas posi ̧c ̃oes
+ ́ımpares do vetor ( ́ındices  ́ımpares).*/
+
+
+ let vetor = [];
+
+for (let i = 0; i < 7; i++) {
+  
+let valor = parseInt(prompt(`Digite o valor inteiro para a posição ${i}:`));
+  
+vetor.push(valor);
+}
+
+let soma = 0;
+
+for (let i = 1; i < vetor.length; i += 2) {
+  
+    soma += vetor[i];
+
+}
+
+console.log(`A soma dos elementos nas posições ímpares é: ${soma}`);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
